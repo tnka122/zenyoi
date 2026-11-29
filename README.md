@@ -1,6 +1,6 @@
 # Zenyoi
 
-A unified dark color theme for terminals (Ghostty / iTerm2) and an editor (Zed).
+Zenyoi (宵, dusk) is a calm, blue-tinted dark theme for Zed, Ghostty, and iTerm2.
 Every target file is generated from a single palette definition, `src/palette.json`.
 
 ## Preview
