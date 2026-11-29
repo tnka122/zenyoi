@@ -5,16 +5,16 @@ Every target file is generated from a single palette definition, `src/palette.js
 
 ## Preview
 
-![Elixir sample rendered with the Zenyoi palette](assets/preview-elixir.png)
-
-<details>
-<summary>TypeScript, Rust, and terminal colors</summary>
-
 ![TypeScript sample rendered with the Zenyoi palette](assets/preview-typescript.png)
 
-![Rust sample rendered with the Zenyoi palette](assets/preview-rust.png)
-
 ![Terminal output rendered with the Zenyoi ANSI colors](assets/preview-terminal.png)
+
+<details>
+<summary>Elixir and Rust</summary>
+
+![Elixir sample rendered with the Zenyoi palette](assets/preview-elixir.png)
+
+![Rust sample rendered with the Zenyoi palette](assets/preview-rust.png)
 
 </details>
 
