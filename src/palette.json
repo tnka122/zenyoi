@@ -1,0 +1,45 @@
+{
+  "name": "Zenyoi",
+  "author": "tnka122",
+  "description": "Zenwritten Dark hues + Aizen Dark vibrancy + Zenith blue-tinted atmosphere",
+  "appearance": "dark",
+  "colors": {
+    "background": "#22262c",
+    "foreground": "#acb4be",
+    "cursor": "#7dbae3",
+    "cursorText": "#22262c",
+    "selectionBackground": "#2c3844",
+    "selectionForeground": "#acb4be",
+    "ansi": {
+      "black": "#363c46",
+      "red": "#d47a7a",
+      "green": "#91be8e",
+      "yellow": "#cda18a",
+      "blue": "#7dbae3",
+      "magenta": "#d398c9",
+      "cyan": "#80bdc6",
+      "white": "#dce0e6",
+      "brightBlack": "#677389",
+      "brightRed": "#d47a7a",
+      "brightGreen": "#91be8e",
+      "brightYellow": "#cda18a",
+      "brightBlue": "#7dbae3",
+      "brightMagenta": "#d398c9",
+      "brightCyan": "#80bdc6",
+      "brightWhite": "#ffffff"
+    },
+    "ui": {
+      "border": "#354352",
+      "activeLine": "#2c343d",
+      "lineNumber": "#475062",
+      "activeLineNumber": "#acb4be",
+      "indentGuide": "#2c3844",
+      "activeIndentGuide": "#475062",
+      "findMatchBackground": "#cda18a80",
+      "linkColor": "#7dbae3",
+      "boldColor": "#dce0e6",
+      "badgeColor": "#d47a7a",
+      "purple": "#aa96d5"
+    }
+  }
+}

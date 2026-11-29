@@ -1,0 +1,31 @@
+# Zenyoi - Ghostty Theme
+# Zenwritten Dark hues + Aizen Dark vibrancy + Zenith blue-tinted atmosphere
+
+background = #22262c
+foreground = #acb4be
+
+cursor-color = #7dbae3
+cursor-text = #22262c
+
+selection-background = #2c3844
+selection-foreground = #acb4be
+
+# Normal colors
+palette = 0=#363c46
+palette = 1=#d47a7a
+palette = 2=#91be8e
+palette = 3=#cda18a
+palette = 4=#7dbae3
+palette = 5=#d398c9
+palette = 6=#80bdc6
+palette = 7=#dce0e6
+
+# Bright colors
+palette = 8=#677389
+palette = 9=#d47a7a
+palette = 10=#91be8e
+palette = 11=#cda18a
+palette = 12=#7dbae3
+palette = 13=#d398c9
+palette = 14=#80bdc6
+palette = 15=#ffffff
