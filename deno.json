@@ -1,6 +1,7 @@
 {
   "tasks": {
-    "build": "deno run --allow-read --allow-write build.ts"
+    "build": "deno run --allow-read --allow-write build.ts",
+    "preview": "deno run --allow-read --allow-write --allow-env=CHROME --allow-run tools/render-preview.ts"
   },
   "fmt": {
     "useTabs": false,

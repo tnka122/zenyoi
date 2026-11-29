@@ -1,32 +1,49 @@
 # Zenyoi
 
-ターミナル（Ghostty / iTerm2）とエディタ（Zed）のための統一カラーテーマです。
-単一のパレット定義（`src/palette.json`）から各ターゲット用ファイルを自動生成しています。
+A unified dark color theme for terminals (Ghostty / iTerm2) and an editor (Zed).
+Every target file is generated from a single palette definition, `src/palette.json`.
 
-## スクリーンショット
+## Preview
 
-> _coming soon_
+![Elixir sample rendered with the Zenyoi palette](assets/preview-elixir.png)
 
-## カラーパレット
+<details>
+<summary>TypeScript, Rust, and terminal colors</summary>
 
-完全な定義は [`src/palette.json`](src/palette.json) を参照してください。色の値はそちらが正で、以下の表は概要です。
+![TypeScript sample rendered with the Zenyoi palette](assets/preview-typescript.png)
 
-| 役割        | プレビュー | 用途                        |
-| ----------- | --------- | -------------------------- |
-| background  | `#22262c` | エディタ / ターミナル背景    |
-| foreground  | `#acb4be` | 本文テキスト                 |
-| comment     | `#677389` | コメント / 行番号            |
-| red         | `#d47a7a` | エラー / 削除               |
-| green       | `#91be8e` | 成功 / 追加 / 文字列        |
-| yellow      | `#cda18a` | 警告 / 数値                 |
-| blue        | `#7dbae3` | 関数 / リンク / カーソル    |
-| magenta     | `#d398c9` | キーワード / 演算子          |
-| cyan        | `#80bdc6` | 型 / 定数                   |
-| purple      | `#aa96d5` | プロパティ / 見出し          |
+![Rust sample rendered with the Zenyoi palette](assets/preview-rust.png)
 
-シンタックス色は CIE Lab で **L\*≈70-73** の範囲に揃え、知覚明度を統一しています。
+![Terminal output rendered with the Zenyoi ANSI colors](assets/preview-terminal.png)
 
-## インストール
+</details>
+
+These images are mock-ups rendered from `src/palette.json` by `deno task preview`, not screenshots of a real application.
+Token colors approximate the Zed theme, so details may differ from what your editor shows.
+The source files are in [`samples/`](samples).
+
+## Color palette
+
+See [`src/palette.json`](src/palette.json) for the full definition.
+That file is the source of truth; the table below is only an overview.
+
+| Role        | Color     | Usage                           |
+| ----------- | --------- | ------------------------------- |
+| background  | `#22262c` | Editor / terminal background    |
+| foreground  | `#acb4be` | Body text                       |
+| comment     | `#677389` | Comments                        |
+| red         | `#d47a7a` | Errors / deletions              |
+| green       | `#91be8e` | Success / additions / strings   |
+| yellow      | `#cda18a` | Warnings / numbers              |
+| blue        | `#7dbae3` | Functions / links / cursor      |
+| magenta     | `#d398c9` | Keywords / operators            |
+| cyan        | `#80bdc6` | Types / constants               |
+| purple      | `#aa96d5` | Properties                      |
+
+Most syntax colors are aligned to **L\*≈70-73** in CIE Lab so that they share the same perceived lightness.
+Red and purple are intentionally lower.
+
+## Installation
 
 ### Ghostty
 
@@ -34,7 +51,7 @@
 cp dist/ghostty/Zenyoi ~/.config/ghostty/themes/Zenyoi
 ```
 
-`~/.config/ghostty/config` に追記:
+Add the following to your Ghostty config:
 
 ```
 theme = Zenyoi
@@ -42,9 +59,9 @@ theme = Zenyoi
 
 ### iTerm2
 
-1. `Preferences` → `Profiles` → `Colors`
-2. `Color Presets...` → `Import...` から `dist/iterm2/Zenyoi.itermcolors` を選択
-3. `Color Presets...` で `Zenyoi` を選択
+1. Open `Settings` → `Profiles` → `Colors`.
+2. Choose `Color Presets...` → `Import...` and select `dist/iterm2/Zenyoi.itermcolors`.
+3. Choose `Zenyoi` from `Color Presets...`.
 
 ### Zed
 
@@ -53,25 +70,32 @@ mkdir -p ~/.config/zed/themes
 cp dist/zed/zenyoi.json ~/.config/zed/themes/
 ```
 
-Zed を再起動後、コマンドパレットから `theme selector: toggle` で `Zenyoi` を選択。
+Open the command palette, run `theme selector: toggle`, and select `Zenyoi`.
 
-## ビルド
+## Build
 
 ```bash
 deno task build
 ```
 
-`src/palette.json` を編集して再実行すると、すべてのターゲットの生成物が更新されます。
+Edit `src/palette.json` and run the build again to regenerate the files for every target.
 
-## ライセンス
+To regenerate the preview images, run the command below.
+It requires Google Chrome and assumes the default macOS install path; set `CHROME` to the browser binary on other platforms or to use another Chromium-based browser.
+
+```bash
+deno task preview
+```
+
+## License
 
 [MIT](LICENSE)
 
 ## Acknowledgments
 
-以下のテーマからインスピレーションを得ています。
+Zenyoi is inspired by the following themes.
 
-- In Ghostty themes: [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes)
+- From the Ghostty themes in [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes)
   - Zenwritten Dark
   - Aizen Dark
 - [Zenith](https://github.com/bkuzmanoski/vscode-theme-zenith)

@@ -1,6 +1,9 @@
 import type { Palette } from "../palette.ts";
 import { adjustL, deriveShades, mix, withAlpha } from "../color.ts";
 
+/** Bracket pair colors (pink / blue / green), tuned to CIE Lab L*=64. */
+export const BRACKET_ACCENTS = ["#c08e9b", "#7b9dcd", "#69a978"];
+
 export function buildZed(p: Palette): string {
   const c = p.colors;
   const a = c.ansi;
@@ -106,11 +109,7 @@ export function buildZed(p: Palette): string {
         "selection": withAlpha(a.blue, 0x40),
       },
     ],
-    "accents": [
-      "#c08e9b",
-      "#7b9dcd",
-      "#69a978",
-    ],
+    "accents": BRACKET_ACCENTS,
     "syntax": {
       "keyword": { "color": a.magenta },
       "function": { "color": a.blue },
