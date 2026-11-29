@@ -65,9 +65,18 @@ theme = Zenyoi
 
 ### Zed
 
+On macOS / Linux:
+
 ```bash
 mkdir -p ~/.config/zed/themes
 cp dist/zed/zenyoi.json ~/.config/zed/themes/
+```
+
+On Windows (PowerShell):
+
+```powershell
+New-Item -ItemType Directory -Force "$env:APPDATA\Zed\themes" | Out-Null
+Copy-Item dist\zed\zenyoi.json "$env:APPDATA\Zed\themes\"
 ```
 
 Open the command palette, run `theme selector: toggle`, and select `Zenyoi`.
